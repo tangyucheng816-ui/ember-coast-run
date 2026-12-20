@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember Coast Run</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <div>
+      <div class="eyebrow"><i></i>12 RINGS · ONE RUNWAY · NO SECOND LAP</div>
+      <h1>EMBER <span>COAST RUN</span></h1>
+      <div class="sub">Thread 12 sky-rings over the coast, then line up the runway. Keyboard or mouse.</div>
+      <div id="dots" aria-hidden="true">
+        <i class="on"></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+    </div>
+    <div id="hudTop">
+      <div class="pill"><small>RINGS</small><b id="rings">0 / 12</b></div>
+      <div class="pill"><small>TIME</small><b id="time">0:00.0</b></div>
+      <div class="pill"><small>SCORE</small><b id="score">0</b></div>
+    </div>
+  </header>
+  <canvas id="c" width="1252" height="640"></canvas>
+  <footer>
+    <div><kbd>&larr;</kbd><kbd>&rarr;</kbd> bank &nbsp;<kbd>&uarr;</kbd><kbd>&darr;</kbd> climb / dive
+      &nbsp;<kbd>W</kbd>/<kbd>S</kbd> throttle &nbsp;<kbd>Space</kbd> boost &nbsp;<kbd>P</kbd> pause
+      &nbsp; mouse steers too</div>
+    <button id="restart">Restart course</button>
+  </footer>
+</div>
+<script src="flight.js"></script>
+<script src="world.js"></script>
+<script src="aircraft.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
